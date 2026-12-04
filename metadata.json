@@ -1,0 +1,6 @@
+{
+  "name": "TIME MASTER",
+  "description": "TIME MASTER – Làm chủ thời gian, làm chủ cuộc sống. Hệ thống quản lý công việc, lịch trình, thói quen, Pomodoro, mục tiêu, nhật ký và trợ lý AI cá nhân.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

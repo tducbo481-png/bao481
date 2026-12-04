@@ -1,0 +1,515 @@
+{
+  "users": [
+    {
+      "id": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "email": "minhanh@timemaster.vn",
+      "name": "Minh Anh",
+      "avatarUrl": "/src/assets/images/avatar_timemaster_user_1796354162518.jpg",
+      "settings": {
+        "theme": "light",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "weekStartsOn": "monday",
+        "pomodoroFocusMinutes": 25,
+        "pomodoroShortBreakMinutes": 5,
+        "pomodoroLongBreakMinutes": 15,
+        "taskDueReminderMinutes": 30,
+        "eventReminderMinutes": 15,
+        "habitReminderEnabled": true,
+        "breakReminderAfterMinutes": 90
+      },
+      "dismissedNotificationIds": [],
+      "createdAt": "2026-12-04T03:22:20.548Z",
+      "passwordHash": "b132a9afbd17771c73c7298275d700d8:ac5c3bc87e533381d7f6a79b54049ce7c15770b96c99e77c8cd530c9db7a2b0369c324cb0014e0ca41f303b77e800dd851a8ef118bdc24d5b0908d79e002cefd"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "0680a80b-1f5c-4029-a177-d59dd86abeaf",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Hoàn thiện báo cáo chiến lược quý IV",
+      "description": "Tổng hợp KPI đội ngũ, biểu đồ tăng trưởng và đề xuất kế hoạch hành động cho tuần tới.",
+      "startDate": "2026-12-04",
+      "dueDate": "2026-12-04",
+      "dueTime": "11:30",
+      "estimatedMinutes": 90,
+      "actualFocusMinutes": 50,
+      "category": "work",
+      "priority": "urgent",
+      "status": "in_progress",
+      "recurrence": "none",
+      "checklist": [
+        {
+          "id": "28a35d62-174b-42cc-ae63-e9d8288fc43c",
+          "title": "Rà soát số liệu doanh thu tháng 11",
+          "completed": true
+        },
+        {
+          "id": "c96df938-262c-4932-a17e-87e3282c735c",
+          "title": "Bổ sung nhận định rủi ro và phương án dự phòng",
+          "completed": false
+        },
+        {
+          "id": "c3be6317-c3ab-41db-a6f1-c2a428171aff",
+          "title": "Xuất slide trình bày gọn gàng",
+          "completed": false
+        }
+      ],
+      "sortOrder": 0,
+      "goalId": "292b1547-7fea-4252-9930-930a8cd15372",
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "a4c86bdc-6d87-42a8-a859-16accfde7f7a",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Luyện viết IELTS Writing Task 2 (300 từ)",
+      "description": "Chủ đề Education & Technology, tập trung cấu trúc đoạn văn mạch lạc và từ vựng học thuật.",
+      "startDate": "2026-12-04",
+      "dueDate": "2026-12-04",
+      "dueTime": "20:30",
+      "estimatedMinutes": 45,
+      "actualFocusMinutes": 25,
+      "category": "study",
+      "priority": "high",
+      "status": "todo",
+      "recurrence": "daily",
+      "checklist": [
+        {
+          "id": "ce5c6a4e-0146-4aca-9f44-d3e07d3e0d09",
+          "title": "Lập dàn ý 5 phút",
+          "completed": true
+        },
+        {
+          "id": "5124d129-5b40-40da-ac4c-d894933e3bcd",
+          "title": "Viết bài hoàn chỉnh trong 35 phút",
+          "completed": false
+        }
+      ],
+      "sortOrder": 1,
+      "goalId": "8e7d32ee-81ac-404f-8483-a70d5f807f04",
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "c3f2cde1-ddf9-4929-94a1-bf5ac9c4154a",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Họp đồng bộ tiến độ thiết kế sản phẩm",
+      "description": "Thống nhất lịch phát hành và phân bổ tài nguyên kiểm thử cùng nhóm kỹ thuật.",
+      "startDate": "2026-12-04",
+      "dueDate": "2026-12-04",
+      "dueTime": "15:00",
+      "estimatedMinutes": 45,
+      "actualFocusMinutes": 0,
+      "category": "work",
+      "priority": "high",
+      "status": "done",
+      "recurrence": "weekly",
+      "checklist": [
+        {
+          "id": "03edb69a-cecb-4590-9233-2998875b640b",
+          "title": "Chuẩn bị agenda cuộc họp",
+          "completed": true
+        },
+        {
+          "id": "019b4305-815c-4644-99bd-6e2780bb8ee4",
+          "title": "Gửi biên bản tổng kết sau họp",
+          "completed": true
+        }
+      ],
+      "sortOrder": 2,
+      "createdAt": "2026-12-04T03:22:20.548Z",
+      "completedAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "720e4751-96ce-4aa4-9874-6efeb6e9fb5a",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Tổng hợp chi tiêu cá nhân tháng trước",
+      "description": "Phân loại các khoản chi thiết yếu, học tập và giải trí để cân đối ngân sách.",
+      "startDate": "2026-12-02",
+      "dueDate": "2026-12-03",
+      "dueTime": "18:00",
+      "estimatedMinutes": 30,
+      "actualFocusMinutes": 0,
+      "category": "personal",
+      "priority": "medium",
+      "status": "overdue",
+      "recurrence": "monthly",
+      "checklist": [],
+      "sortOrder": 3,
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "0fd68bbc-00c0-4e9a-bd5d-6250bbfdd8fc",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Chạy bộ phục hồi 5km công viên",
+      "description": "Giữ nhịp tim ổn định vùng Aerobic và giãn cơ sau chạy 10 phút.",
+      "startDate": "2026-12-04",
+      "dueDate": "2026-12-04",
+      "dueTime": "17:30",
+      "estimatedMinutes": 40,
+      "actualFocusMinutes": 0,
+      "category": "health",
+      "priority": "medium",
+      "status": "todo",
+      "recurrence": "none",
+      "checklist": [],
+      "sortOrder": 4,
+      "goalId": "0d17e1f8-f04b-4268-8909-44608afdcb25",
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "8ab6d9fd-fb8f-4bee-a1f0-da7bd33ec88f",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Đọc 2 chương sách Deep Work",
+      "description": "Ghi chú lại 3 phương pháp bảo vệ khung giờ tập trung sâu không bị gián đoạn.",
+      "startDate": "2026-12-05",
+      "dueDate": "2026-12-05",
+      "dueTime": "21:00",
+      "estimatedMinutes": 35,
+      "actualFocusMinutes": 0,
+      "category": "study",
+      "priority": "low",
+      "status": "todo",
+      "recurrence": "daily",
+      "checklist": [],
+      "sortOrder": 5,
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "dd2272c1-d538-4897-9338-0cf71c690428",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Deep Work: Hoàn thiện báo cáo Q4",
+      "description": "Khung giờ tập trung cao độ không thông báo.",
+      "date": "2026-12-04",
+      "startTime": "09:00",
+      "endTime": "10:30",
+      "category": "work",
+      "linkedTaskId": "0680a80b-1f5c-4029-a177-d59dd86abeaf",
+      "reminderMinutes": 15,
+      "location": "Bàn làm việc cá nhân",
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "a6ca4b59-3858-46c1-97ff-08d83405d119",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Họp đồng bộ thiết kế sản phẩm",
+      "description": "Review sprint và kiểm thử giao diện.",
+      "date": "2026-12-04",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "category": "work",
+      "linkedTaskId": "c3f2cde1-ddf9-4929-94a1-bf5ac9c4154a",
+      "reminderMinutes": 15,
+      "location": "Google Meet",
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "94355e5f-4d91-427d-95b1-0404c91564aa",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Chạy bộ & Giãn cơ",
+      "description": "Vận động ngoài trời giải tỏa căng thẳng.",
+      "date": "2026-12-04",
+      "startTime": "17:30",
+      "endTime": "18:15",
+      "category": "health",
+      "linkedTaskId": "0fd68bbc-00c0-4e9a-bd5d-6250bbfdd8fc",
+      "reminderMinutes": 15,
+      "location": "Công viên Thống Nhất",
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "502af890-f594-4834-a833-4eaf0c6b56be",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Luyện viết IELTS Task 2",
+      "description": "Thực hành viết và tự chấm lỗi ngữ pháp.",
+      "date": "2026-12-04",
+      "startTime": "20:00",
+      "endTime": "20:45",
+      "category": "study",
+      "linkedTaskId": "a4c86bdc-6d87-42a8-a859-16accfde7f7a",
+      "reminderMinutes": 10,
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "895b9b1f-4587-4c62-b7bc-03d8da3c8fa7",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Lên kế hoạch tuần & Sắp xếp ưu tiên",
+      "description": "Rà soát mục tiêu ngắn hạn và phân bổ lịch trình.",
+      "date": "2026-12-05",
+      "startTime": "08:30",
+      "endTime": "09:30",
+      "category": "personal",
+      "reminderMinutes": 15,
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "e20fbdca-6200-4d0c-a4fa-fe891476f2f9",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Xem phim & Thư giãn cuối ngày",
+      "description": "Nghỉ ngơi phục hồi năng lượng.",
+      "date": "2026-12-06",
+      "startTime": "20:30",
+      "endTime": "22:00",
+      "category": "leisure",
+      "reminderMinutes": 10,
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    }
+  ],
+  "habits": [
+    {
+      "id": "d9a1622c-cb59-484b-961a-38266055ad95",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Đọc sách 30 phút",
+      "description": "Đọc sách chuyên môn hoặc phát triển tư duy trước giờ ngủ.",
+      "category": "study",
+      "targetDaysPerWeek": 6,
+      "reminderTime": "21:15",
+      "completedDates": [
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "488fe2e5-02e7-4795-a587-df8feb806463",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Tập thể dục / Vận động 30 phút",
+      "description": "Chạy bộ, giãn cơ hoặc tập luyện nhẹ giữ nhịp năng lượng.",
+      "category": "health",
+      "targetDaysPerWeek": 5,
+      "reminderTime": "17:30",
+      "completedDates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "7487579e-0a49-4d30-b104-0e3dc749b93c",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Học tiếng Anh 20 phút",
+      "description": "Nghe podcast tiếng Anh và ôn 15 từ vựng mới.",
+      "category": "study",
+      "targetDaysPerWeek": 7,
+      "reminderTime": "07:30",
+      "completedDates": [
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "c3b758a8-131c-4388-ad57-8ffbaff9a47d",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Uống đủ 2 lít nước",
+      "description": "Chia đều 8 cốc nước trong suốt ngày làm việc.",
+      "category": "health",
+      "targetDaysPerWeek": 7,
+      "reminderTime": "10:00",
+      "completedDates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "d3bf9ae8-3da1-45c4-9906-862304fee5e6",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Ngủ đúng giờ trước 23:00",
+      "description": "Ngưng sử dụng thiết bị điện tử 20 phút trước khi ngủ.",
+      "category": "rest",
+      "targetDaysPerWeek": 6,
+      "reminderTime": "22:30",
+      "completedDates": [
+        "2026-11-29",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    }
+  ],
+  "pomodoroSessions": [
+    {
+      "id": "f0605e47-bc15-443b-bb50-b7fbab37e759",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "taskId": "0680a80b-1f5c-4029-a177-d59dd86abeaf",
+      "taskTitle": "Hoàn thiện báo cáo chiến lược quý IV",
+      "mode": "focus",
+      "durationMinutes": 25,
+      "date": "2026-12-04",
+      "completedAt": "2026-12-04T00:22:20.548Z"
+    },
+    {
+      "id": "f05730b4-1ba6-4052-9177-9072fea5770e",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "taskId": "0680a80b-1f5c-4029-a177-d59dd86abeaf",
+      "taskTitle": "Hoàn thiện báo cáo chiến lược quý IV",
+      "mode": "focus",
+      "durationMinutes": 25,
+      "date": "2026-12-04",
+      "completedAt": "2026-12-04T01:22:20.548Z"
+    },
+    {
+      "id": "9d74ee5c-38e9-4e1a-8a30-806cac743b7b",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "taskId": "a4c86bdc-6d87-42a8-a859-16accfde7f7a",
+      "taskTitle": "Luyện viết IELTS Writing Task 2 (300 từ)",
+      "mode": "focus",
+      "durationMinutes": 25,
+      "date": "2026-12-03",
+      "completedAt": "2026-12-03T01:22:20.548Z"
+    },
+    {
+      "id": "08961196-f641-4707-b9f1-dc4fbb90e4bb",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "taskId": "c3f2cde1-ddf9-4929-94a1-bf5ac9c4154a",
+      "taskTitle": "Họp đồng bộ tiến độ thiết kế sản phẩm",
+      "mode": "focus",
+      "durationMinutes": 50,
+      "date": "2026-12-02",
+      "completedAt": "2026-12-02T01:22:20.548Z"
+    },
+    {
+      "id": "af403c13-8dd5-4715-9253-0aef1147f6c2",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "taskId": "a4c86bdc-6d87-42a8-a859-16accfde7f7a",
+      "taskTitle": "Luyện viết IELTS Writing Task 2 (300 từ)",
+      "mode": "focus",
+      "durationMinutes": 75,
+      "date": "2026-12-01",
+      "completedAt": "2026-12-01T01:22:20.548Z"
+    },
+    {
+      "id": "1df44995-ec6c-4fea-9b0e-a96f2b1e9591",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "taskId": "0680a80b-1f5c-4029-a177-d59dd86abeaf",
+      "taskTitle": "Hoàn thiện báo cáo chiến lược quý IV",
+      "mode": "focus",
+      "durationMinutes": 50,
+      "date": "2026-11-30",
+      "completedAt": "2026-11-30T01:22:20.548Z"
+    }
+  ],
+  "goals": [
+    {
+      "id": "8e7d32ee-81ac-404f-8483-a70d5f807f04",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Hoàn thành chứng chỉ IELTS 7.5",
+      "description": "Nâng cao kỹ năng Speaking và Writing học thuật thông qua luyện đề đều đặn mỗi ngày.",
+      "horizon": "long_term",
+      "category": "study",
+      "startDate": "2026-11-19",
+      "deadline": "2026-12-29",
+      "progress": 67,
+      "milestones": [
+        {
+          "id": "3f0a81c8-db69-4c7f-aa2b-651e42a9ce4a",
+          "title": "Hoàn tất 15 bài Reading Cambridge",
+          "completed": true
+        },
+        {
+          "id": "81062ad9-53c5-4663-a22e-88657d6a39c5",
+          "title": "Viết và sửa 10 bài Task 2 chuyên sâu",
+          "completed": true
+        },
+        {
+          "id": "418d697a-c292-4d65-990d-b4a12c969478",
+          "title": "Thực hành Speaking Part 2 & 3 mỗi tối",
+          "completed": false
+        }
+      ],
+      "status": "active",
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "292b1547-7fea-4252-9930-930a8cd15372",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Ra mắt phiên bản sản phẩm Q4 đúng hạn",
+      "description": "Hoàn thiện giao diện, kiểm thử luồng người dùng và tối ưu hiệu năng trước ngày bàn giao.",
+      "horizon": "short_term",
+      "category": "work",
+      "startDate": "2026-11-24",
+      "deadline": "2026-12-08",
+      "progress": 50,
+      "milestones": [
+        {
+          "id": "a04672ab-8b5d-45df-a3e4-099671c4f2b0",
+          "title": "Chốt tài liệu thiết kế hệ thống",
+          "completed": true
+        },
+        {
+          "id": "49be9017-cc3c-4688-948f-da93fb271377",
+          "title": "Hoàn thiện báo cáo phân tích số liệu",
+          "completed": false
+        },
+        {
+          "id": "66c51053-8395-4f1c-820d-981e21e2a903",
+          "title": "Demo nội bộ và xử lý phản hồi",
+          "completed": false
+        }
+      ],
+      "status": "active",
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "0d17e1f8-f04b-4268-8909-44608afdcb25",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "title": "Chạy bộ tích lũy 60km trong tháng",
+      "description": "Duy trì thể lực và sự minh mẫn bằng lịch chạy 3-4 buổi/tuần.",
+      "horizon": "short_term",
+      "category": "health",
+      "startDate": "2026-11-22",
+      "deadline": "2026-12-14",
+      "progress": 100,
+      "milestones": [
+        {
+          "id": "960c8b64-dcdf-4619-8f7c-8e0ed08d3757",
+          "title": "Đạt mốc 30km nửa đầu tháng",
+          "completed": true
+        },
+        {
+          "id": "eb59df49-be9f-48e0-9a2a-73f1346599d2",
+          "title": "Hoàn thành 60km tổng cự ly",
+          "completed": true
+        }
+      ],
+      "status": "completed",
+      "createdAt": "2026-12-04T03:22:20.548Z"
+    }
+  ],
+  "journals": [
+    {
+      "id": "c85995b5-2815-45d6-a34f-9823cf95be26",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "date": "2026-12-04",
+      "mood": "good",
+      "doneToday": "Hoàn thành 2 phiên tập trung sâu cho báo cáo quý IV và chốt xong cuộc họp đồng bộ sản phẩm.",
+      "achievements": "Giữ được nhịp tập trung liên tục 50 phút buổi sáng không kiểm tra mạng xã hội.",
+      "improvements": "Cần xử lý dứt điểm công việc tổng hợp chi tiêu bị quá hạn trước 19:00 tối nay.",
+      "notes": "Năng lượng buổi sáng rất tốt, nên ưu tiên các việc đòi hỏi phân tích sâu từ 08:30 đến 11:00.",
+      "updatedAt": "2026-12-04T03:22:20.548Z"
+    },
+    {
+      "id": "254bec22-48b3-4a5f-9b7f-294fe61d55a0",
+      "userId": "90d7bfe5-76c2-4f3b-a9e7-013c63729d20",
+      "date": "2026-12-03",
+      "mood": "great",
+      "doneToday": "Hoàn thành đầy đủ 5 thói quen ngày và luyện viết 1 bài IELTS hoàn chỉnh.",
+      "achievements": "Duy trì chuỗi học tiếng Anh liên tiếp 6 ngày.",
+      "improvements": "Buổi chiều hơi mất tập trung khoảng 30 phút do họp kéo dài.",
+      "notes": "Ngủ sớm giúp tinh thần tỉnh táo rõ rệt vào sáng hôm sau.",
+      "updatedAt": "2026-12-04T03:22:20.548Z"
+    }
+  ]
+}
